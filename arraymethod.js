@@ -73,11 +73,11 @@
 // let output=num.filter(n=>n>30)
 // console.log(output)
 
-// reverse
+reverse
 
-// let num=[2,4,23,5,5,234,455,34,6,6,53,2,]
-// let output=num.reverse(n=>n)
-// console.log(output)
+let num=[2,4,23,5,5,234,455,34,6,6,53,2,]
+let output=num.reverse(n=>n)
+console.log(output)
 
 
 
